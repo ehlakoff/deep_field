@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="DFA — четыре аналитических приложения для криптовалютного рынка. Локальные инструменты для анализа и планирования сделок.">
+  <meta name="theme-color" content="#000000">
+  <title>DFA — Аналитические приложения для криптовалютного рынка</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="mesh" aria-hidden="true"><span class="orb"></span></div>
+<div class="grain" aria-hidden="true"></div>
+
+<!-- ===== NAV ===== -->
+<nav class="island" id="island">
+  <a href="#top" class="island-mark">
+    <span class="mark-glyph">DFA</span>
+    <span class="mark-text">Deep Field Analytics</span>
+  </a>
+
+  <div class="island-links">
+    <a href="#products">Продукты</a>
+    <a href="#foundation">Основа</a>
+    <a href="#access">Доступ</a>
+    <a href="#contact">Контакты</a>
+  </div>
+
+  <div class="island-actions">
+    <a href="#contact" class="nav-login">Войти</a>
+    <button class="icon-btn" id="themeToggle" aria-label="Сменить тему">
+      <span class="icon-sun">☀</span><span class="icon-moon">☾</span>
+    </button>
+    <button class="burger" id="burger" aria-label="Меню" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ===== MOBILE OVERLAY ===== -->
+<div class="overlay" id="overlay">
+  <div class="overlay-inner">
+    <a href="#products" data-close>Продукты</a>
+    <a href="#foundation" data-close>Основа</a>
+    <a href="#access" data-close>Доступ</a>
+    <a href="#contact" data-close>Контакты</a>
+    <a href="#contact" class="overlay-login">Войти в панель</a>
+  </div>
+</div>
+
+<main id="top">
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <canvas id="heroCanvas" aria-hidden="true"></canvas>
+
+    <div class="hero-inner">
+      <div class="eyebrow hero-anim" style="--d:0ms">
+        <span class="dot"></span>
+        Analytical software · Est. 2026
+      </div>
+
+      <h1 class="hero-anim" style="--d:80ms">
+        Аналитические приложения<br>
+        для криптовалютного рынка
+      </h1>
+
+      <p class="hero-lead hero-anim" style="--d:180ms">
+        Четыре самостоятельных инструмента: внутридневная торговля,
+        стратегический обзор, отбор инструментов и разбор по горизонтам.
+        Работают локально. Ордера не выставляются.
+      </p>
+
+      <div class="hero-cta hero-anim" style="--d:280ms">
+        <a href="#products" class="btn btn-solid">
+          <span>Перейти к продуктам</span>
+          <span class="btn-ico">↗</span>
+        </a>
+        <a href="#access" class="btn btn-line">
+          <span>Условия поставки</span>
+          <span class="btn-ico">→</span>
+        </a>
+      </div>
+
+      <div class="hero-stats hero-anim" style="--d:380ms">
+        <div class="stat">
+          <div class="stat-num">04</div>
+          <div class="stat-label">Приложения</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">03</div>
+          <div class="stat-label">Класса активов</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">04</div>
+          <div class="stat-label">Горизонта</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">400+</div>
+          <div class="stat-label">Тестов</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-hint" aria-hidden="true"><span></span></div>
+  </section>
+
+  <!-- ===== PRODUCTS ===== -->
+  <section id="products" class="section">
+    <header class="section-head">
+      <div class="eyebrow" data-reveal><span class="dot"></span>Продукты</div>
+      <h2 data-reveal style="--d:60ms">Состав поставки</h2>
+      <p class="section-lead" data-reveal style="--d:120ms">
+        Четыре приложения закрывают полный цикл работы с рынком: от отбора
+        инструмента до расчёта точки входа. Каждое можно использовать
+        отдельно.
+      </p>
+    </header>
+
+    <!-- 01 SCALP -->
+    <article class="product" data-reveal>
+      <div class="product-head">
+        <div class="product-id">01</div>
+        <div class="product-title-wrap">
+          <h3>DFA Scalp</h3>
+          <p class="product-tag">Рабочее место для внутридневной торговли</p>
+        </div>
+        <div class="product-badges">
+          <span class="badge">Beta</span>
+          <span class="badge badge-mono">v1.6.0</span>
+        </div>
+      </div>
+
+      <div class="product-body">
+        <div class="product-desc">
+          <p>
+            Сводит в одно окно всё, что нужно для быстрого решения:
+            текущую ситуацию по инструменту, качество входа и готовый план
+            сделки.
+          </p>
+          <p>
+            Приоритет отдаётся инструментам с узким спредом и достаточной
+            подвижностью — там, где цель покрывает издержки. Инструменты,
+            где это условие не выполняется, помечаются как непригодные.
+          </p>
+        </div>
+
+        <div class="product-specs">
+          <div class="spec-row">
+            <span class="spec-key">Назначение</span>
+            <span class="spec-val">Внутридневные сделки</span>
+          </div>
+          <div class="spec-row">
+            <span class="spec-key">Экран</span>
+            <span class="spec-val">Готовый план: вход, стоп, цель, R:R</span>
+          </div>
+          <div class="spec-row">
+            <span class="spec-key">Фильтры</span>
+            <span class="spec-val">Отсев инструментов по издержкам</span>
+          </div>
+          <div class="spec-row">
+            <span class="spec-key">Режимы</span>
+            <span class="spec-val">Основная сессия · до и после</span>
+          </div>
+          <div class="spec-row">
+            <span class="spec-key">Активы</span>
+            <span class="spec-val">Криптовалюты · Акции · Металлы</span>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- 02 TERMINAL -->
+    <article class="product" data-reveal>
+      <div class="product-head">
+        <div class="product-id">02</div>
+        <div class="product-title-wrap">
+          <h3>DFA Terminal</h3>
+          <p class="product-tag">Стратегический обзор рынка</p>
+        </div>
+        <div class="product-badges">
+          <span class="badge badge-solid">Основной</span>
+          <span class="badge badge-mono">v2.6.0</span>
+        </div>
+      </div>
+
+      <div class="product-body">
+        <div class="product-desc">
+          <p>
+            Приложение для стратегического взгляда: где рынок находится
+            сейчас, в какой он стадии и какие зоны впереди.
+          </p>
+          <p>
+            Прогноз на два-три месяца показывает диапазон сценариев, а не
+            одну целевую цену. Рядом — ожидаемая доходность и величина
+            риска в худшем случае.
+          </p>
+        </div>
+
+        <div class="product-specs">
+          <div class="spec-row">
+            <span class="spec-key">Назначение</span>
+            <span class="spec-val">Средне- и долгосрочный контекст</span>
+          </div>
+          <div class="spec-row">
+            <span class="spec-key">Горизонт</span>
+            <span class="spec-val">Два–три месяца</span>
+          </div>
+          <div class="spec-row">
+            <span class="spec-key">Результат</span>
+            <span class="spec-val">Зоны и ориентиры с вероятностями</span>
+          </div>
+          <div class="spec-row">
+            <span class="spec-key">Риск</span>
+            <span class="spec-val">Оценка просадки и худшего сценария</span>
+          </div>
+          <div class="spec-row">
+            <span class="spec-key">Покрытие</span>
+            <span class="spec-val">Криптовалюты · Металлы · Крупные акции</span>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- 03 ENGINE -->
+    <article class="product" data-reveal>
+      <div class="product-head">
+        <div class="product-id">03</div>
+        <div class="product-title-wrap">
+          <h3>DFA Engine</h3>
+          <p class="product-tag">Отбор инструментов по всему рынку</p>
+        </div>
+        <div class="product-badges">
+          <span class="badge">Beta</span>
+          <span class="badge badge-mono">v1.0.0</span>
+        </div>
+      </div>
+
+      <div class="product-body">
+        <div class="product-desc">
+          <p>
+            Сканирует рынок целиком и ранжирует инструменты по текущей
+            привлекательности. Задача — не просматривать сотни графиков,
+            а получить короткий список того, что заслуживает внимания.
+          </p>
+          <p>
+            Данные обновляются непрерывно, поэтому список отражает рынок
+            в моменте, а не вчерашнее закрытие.
+          </p>
+        </div>
+
+        <div class="product-specs">
+          <div class="spec-row">
+            <span class="spec-key">Назначение</span>
+            <span class="spec-val">Отбор инструментов</span>
+          </div>
+          <div class="spec-row">
+            <span class="spec-key">Охват</span>
+            <span class="spec-val">Весь рынок фьючерсов</span>
+          </div>
+          <div class="spec-row">
+            <span class="spec-key">Экран</span>
+            <span class="spec-val">Короткий список с рейтингом</span>
+          </div>
+          <div class="spec-row">
+            <span class="spec-key">Обновление</span>
+            <span class="spec-val">В реальном времени</span>
+          </div>
+          <div class="spec-row">
+            <span class="spec-key">Скорость</span>
+            <span class="spec-val">Мгновенный отклик интерфейса</span>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- 04 ANALYZE -->
+    <article class="product" data-reveal>
+      <div class="product-head">
+        <div class="product-id">04</div>
+        <div class="product-title-wrap">
+          <h3>DFA Analyze</h3>
+          <p class="product-tag">Разбор инструмента по горизонтам</p>
+        </div>
+        <div class="product-badges">
+          <span class="badge">Beta</span>
+          <span class="badge badge-mono">v1.0.0</span>
+        </div>
+      </div>
+
+      <div class="product-body">
+        <div class="product-desc">
+          <p>
+            Разбирает инструмент на нескольких горизонтах: что происходит
+            на каждом и насколько они согласованы между собой. Отдельно —
+            прогноз на два-три месяца вперёд.
+          </p>
+          <p>
+            Показывает стадию движения: условия ещё формируются или уже
+            отработаны. Это различие меняет вывод сильнее, чем сам тренд.
+          </p>
+        </div>
+
+        <div class="product-specs">
+          <div class="spec-row">
+            <span class="spec-key">Назначение</span>
+            <span class="spec-val">Глубокий разбор инструмента</span>
+          </div>
+          <div class="spec-row">
+            <span class="spec-key">Горизонты</span>
+            <span class="spec-val">Четыре таймфрейма</span>
+          </div>
+          <div class="spec-row">
+            <span class="spec-key">Согласованность</span>
+            <span class="spec-val">Совпадают ли сигналы горизонтов</span>
+          </div>
+          <div class="spec-row">
+            <span class="spec-key">Прогноз</span>
+            <span class="spec-val">Два–три месяца</span>
+          </div>
+          <div class="spec-row">
+            <span class="spec-key">Активы</span>
+            <span class="spec-val">Криптовалюты · Технологический сектор · Индексы</span>
+          </div>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <!-- ===== FOUNDATION ===== -->
+  <section id="foundation" class="section">
+    <header class="section-head">
+      <div class="eyebrow" data-reveal><span class="dot"></span>Основа</div>
+      <h2 data-reveal style="--d:60ms">Технические принципы</h2>
+      <p class="section-lead" data-reveal style="--d:120ms">
+        Единый фундамент для всех четырёх приложений: одинаковые требования
+        к данным, расчётам и хранению.
+      </p>
+    </header>
+
+    <div class="foundation-grid">
+      <div class="foundation-item" data-reveal>
+        <span class="foundation-num">01</span>
+        <h4>Локальная работа</h4>
+        <p>
+          Приложения устанавливаются на Windows и работают без сервера.
+          Пользовательские данные остаются на его машине.
+        </p>
+      </div>
+      <div class="foundation-item" data-reveal style="--d:60ms">
+        <span class="foundation-num">02</span>
+        <h4>Открытые данные</h4>
+        <p>
+          Рыночные данные берутся из открытых источников. Ключи и платные
+          подписки на стороне приложений не требуются.
+        </p>
+      </div>
+      <div class="foundation-item" data-reveal style="--d:120ms">
+        <span class="foundation-num">03</span>
+        <h4>Без исполнения сделок</h4>
+        <p>
+          Приложения читают рынок и выполняют расчёты. Доступ к торговле
+          отсутствует по конструкции, решение принимает пользователь.
+        </p>
+      </div>
+      <div class="foundation-item" data-reveal style="--d:180ms">
+        <span class="foundation-num">04</span>
+        <h4>Проверяемые расчёты</h4>
+        <p>
+          Свыше 400 автоматических тестов. Модели проверяются на
+          исторических данных, а не только на текущем рынке.
+        </p>
+      </div>
+    </div>
+
+    <div class="stack-row" data-reveal>
+      <div class="stack-cell">
+        <span class="stack-label">Платформа</span>
+        <span class="stack-value">Windows 10 / 11</span>
+      </div>
+      <div class="stack-cell">
+        <span class="stack-label">Стек</span>
+        <span class="stack-value">Python · PySide6</span>
+      </div>
+      <div class="stack-cell">
+        <span class="stack-label">Данные</span>
+        <span class="stack-value">Открытые источники</span>
+      </div>
+      <div class="stack-cell">
+        <span class="stack-label">Формат</span>
+        <span class="stack-value">Portable · без установки</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ACCESS ===== -->
+  <section id="access" class="section">
+    <header class="section-head">
+      <div class="eyebrow" data-reveal><span class="dot"></span>Доступ</div>
+      <h2 data-reveal style="--d:60ms">Варианты поставки</h2>
+      <p class="section-lead" data-reveal style="--d:120ms">
+        Три формата: одно приложение, полный набор или личная интеграция
+        с настройкой под задачу.
+      </p>
+    </header>
+
+    <div class="access-grid">
+      <article class="access-card" data-reveal>
+        <div class="access-head">
+          <h3>Личный</h3>
+          <p class="access-for">Для одного трейдера</p>
+        </div>
+        <ul class="access-list">
+          <li>Одно приложение на выбор</li>
+          <li>Одна машина</li>
+          <li>Обновления в течение года</li>
+          <li>Поддержка по почте</li>
+        </ul>
+        <div class="access-foot">
+          <span class="access-price">По запросу</span>
+          <a href="#contact" class="btn btn-line btn-sm">
+            <span>Запросить</span><span class="btn-ico">→</span>
+          </a>
+        </div>
+      </article>
+
+      <article class="access-card access-card-main" data-reveal style="--d:80ms">
+        <div class="access-head">
+          <h3>Полный набор</h3>
+          <p class="access-for">Все четыре приложения</p>
+        </div>
+        <ul class="access-list">
+          <li>Scalp · Terminal · Engine · Analyze</li>
+          <li>До двух машин</li>
+          <li>Обновления в течение года</li>
+          <li>Приоритетная поддержка</li>
+          <li>Помощь с настройкой</li>
+        </ul>
+        <div class="access-foot">
+          <span class="access-price">По запросу</span>
+          <a href="#contact" class="btn btn-solid btn-sm">
+            <span>Запросить</span><span class="btn-ico">→</span>
+          </a>
+        </div>
+      </article>
+
+      <article class="access-card" data-reveal style="--d:160ms">
+        <div class="access-head">
+          <h3>Личная интеграция</h3>
+          <p class="access-for">Настройка под вашу задачу</p>
+        </div>
+        <ul class="access-list">
+          <li>Подбор приложений под ваш рынок</li>
+          <li>Ваши активы и рабочие пресеты</li>
+          <li>Личный канал в Telegram</li>
+          <li>Сопровождение первый месяц</li>
+        </ul>
+        <div class="access-foot">
+          <span class="access-price">По запросу</span>
+          <a href="https://t.me/deepfieldanalytics"
+             class="btn btn-line btn-sm" target="_blank" rel="noopener">
+            <span>Telegram</span><span class="btn-ico">↗</span>
+          </a>
+        </div>
+      </article>
+    </div>
+
+    <div class="access-login" data-reveal>
+      <span class="access-login-text">Уже есть доступ?</span>
+      <a href="#contact" class="btn btn-solid btn-sm">
+        <span>Войти в панель</span><span class="btn-ico">→</span>
+      </a>
+    </div>
+
+    <p class="access-note" data-reveal>
+      Приложения поставляются в текущем виде, без гарантии доходности.
+      Это аналитические инструменты; торговая логика остаётся за
+      пользователем.
+    </p>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="section">
+    <div class="contact-block" data-reveal>
+      <div class="contact-left">
+        <div class="eyebrow"><span class="dot"></span>Контакты</div>
+        <h2>Запрос коммерческого предложения</h2>
+      </div>
+      <div class="contact-right">
+        <p>
+          Укажите интересующее приложение и задачу. В ответ — состав
+          поставки, стоимость и порядок передачи.
+        </p>
+        <div class="contact-links">
+          <a class="contact-mail" href="https://t.me/deepfieldanalytics"
+             target="_blank" rel="noopener">
+            Telegram · @deepfieldanalytics
+            <span>↗</span>
+          </a>
+          <a class="contact-mail" href="mailto:research@deepfieldanalytics.com">
+            research@deepfieldanalytics.com
+            <span>↗</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="mark-glyph">DFA</span>
+      <span class="footer-sub">Deep Field Analytics</span>
+    </div>
+    <p class="footer-note">
+      © 2026 Deep Field Analytics. Все права защищены.<br>
+      Scalp, Terminal, Engine и Analyze находятся в стадии тестирования.
+      Информация не является индивидуальной инвестиционной рекомендацией.
+      Историческая доходность не гарантирует будущих результатов.
+    </p>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
